@@ -1,0 +1,343 @@
+* {
+  padding: 0;
+  margin: 0;
+  scroll-behavior: smooth;
+}
+
+nav {
+  background-color: white;
+  box-shadow: 1px 0px 4px;
+  padding: 8px;
+  position: fixed;
+  width: 100%;
+  z-index: 99;
+}
+nav p {
+  list-style-type: none;
+}
+
+nav p a {
+  text-decoration: none;
+  color: black;
+  display: inline-block;
+  letter-spacing: 3px;
+  padding: 12px;
+}
+
+nav ul {
+  float: right;
+  margin-top: -28px;
+  margin-right: 20px;
+}
+
+nav ul li {
+  display: inline-block;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: black;
+  letter-spacing: 3px;
+  padding: 12px;
+}
+
+nav ul li a:hover {
+  background-color: rgba(0, 0, 0, 0.247);
+}
+
+nav p a:hover {
+  background-color: rgba(0, 0, 0, 0.247);
+}
+
+.burger {
+  position: relative;
+}
+
+.burger p {
+  position: absolute;
+  font-size: 30px;
+  bottom: 31px;
+  left: 17px;
+  color: rgba(0, 0, 0, 0.568);
+  letter-spacing: 7px;
+}
+
+.about {
+  padding: 60px 2%;
+}
+
+.about .left {
+  float: left;
+  opacity: 0.75;
+}
+
+.about .left img {
+  width: 80%;
+}
+.about .right {
+  overflow: hidden;
+}
+
+.about .right h1 {
+  text-align: center;
+  padding-bottom: 40px;
+  font-weight: 100;
+  letter-spacing: 4px;
+}
+
+.about .right h3 {
+  text-align: center;
+  font-weight: 100;
+  letter-spacing: 4px;
+}
+
+.about .top {
+  line-height: 28px;
+  padding-top: 15px;
+  font-size: 18px;
+}
+
+.about .right .bottom {
+  padding-top: 20px;
+  line-height: 28px;
+  color: rgba(0, 0, 0, 0.473);
+  font-size: 18px;
+}
+
+.about .top span {
+  background-color: rgba(128, 128, 128, 0.219);
+  padding: 5px;
+}
+
+.line {
+  border: 1px solid rgba(0, 0, 0, 0.13);
+  width: 80%;
+  text-align: center;
+  margin: 0 auto;
+  border-bottom: 0.5px;
+  margin-top: 100px;
+}
+
+/* .our {
+  float: left;
+  margin-left: 120px;
+}
+
+.our h1 {
+  letter-spacing: 7px;
+  text-align: center;
+  padding: 40px;
+  padding-top: 270px;
+}
+
+.our h2 {
+  letter-spacing: 4px;
+  padding: 10px;
+  margin-left: 20px;
+  color: rgba(0, 0, 0, 0.884);
+}
+
+.our p {
+  padding: 10px;
+  color: rgba(0, 0, 0, 0.616);
+  margin-left: 20px;
+}
+ */
+
+.ourmenu {
+  padding: 30px 8%;
+}
+
+.ourmenu .left {
+  float: left;
+  margin-right: 60px;
+}
+
+.ourmenu .left h2 {
+  text-align: center;
+  letter-spacing: 3px;
+  padding-bottom: 45px;
+  font-weight: 100;
+  font-size: 40px;
+}
+
+.ourmenu .left h3 {
+  padding-bottom: 25px;
+  letter-spacing: 3px;
+  font-weight: 100;
+}
+
+.ourmenu .left p {
+  padding-bottom: 50px;
+  color: grey;
+}
+
+.ourmenu .right {
+  opacity: 0.75;
+}
+
+.lines {
+  margin: 60px 0px 20px 0px;
+  border: 0.1px solid rgba(0, 0, 0, 0.13);
+  width: 80%;
+  border-bottom: 0.5px;
+  text-align: center;
+  margin: 0 auto;
+}
+
+/* .rice {
+  padding-top: 200px;
+  
+  text-align: center;
+  opacity: 0.75;
+  border-radius: 7px;
+} */
+
+.con {
+  padding: 20px 8%;
+}
+
+.con h1 {
+  letter-spacing: 5px;
+  padding-top: 80px;
+  font-weight: 100;
+}
+
+.con p {
+  padding-top: 70px;
+}
+
+.con h3 {
+  padding-top: 20px;
+  color: rgba(110, 110, 158, 0.774);
+}
+
+.form form {
+  padding: 25px 0px;
+}
+
+.form form input {
+  width: 100%;
+  height: 40px;
+  border: none;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.144);
+  margin-bottom: 28px;
+  text-indent: 8px;
+}
+
+.form form button {
+  padding: 15px;
+  border: none;
+}
+
+.form form button:hover {
+  background-color: rgba(128, 128, 128, 0.534);
+}
+
+.gray {
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.144);
+  margin-top: 60px;
+  padding: 50px 0px;
+}
+
+.gray a {
+  color: black;
+}
+
+.gray a:hover {
+  color: green;
+}
+
+@media screen and (max-width: 862px) {
+  .about {
+    padding: 60px 2%;
+  }
+
+  .about .left {
+    margin-right: 40px;
+
+    width: 50%;
+  }
+
+  .about .left img {
+    width: 100%;
+    /* display: none; */
+  }
+
+  .about .right .bottom {
+    display: none;
+  }
+
+  .ourmenu {
+    padding: 30px 2%;
+  }
+
+  .ourmenu .right img {
+    width: 100%;
+  }
+
+  .con {
+    padding: 20px 2%;
+  }
+}
+
+@media screen and (min-width: 2560px) {
+  .burger {
+    padding: 0px 17%;
+  }
+
+  .burger p {
+    left: 490px;
+  }
+
+  .about {
+    padding: 60px 30%;
+  }
+
+  .ourmenu {
+    padding: 30px 30%;
+  }
+  .con {
+    padding: 30px 30%;
+  }
+}
+
+@media screen and (max-width: 471px) {
+  nav ul {
+    display: none;
+  }
+
+  .about .right {
+    padding: 0px 2%;
+  }
+
+  .about .left {
+    display: none;
+  }
+  .about .right .bottom {
+    display: block;
+  }
+
+  .ourmenu {
+    padding: 10px 8%;
+  }
+
+  .ourmenu .left {
+    margin-right: 0px;
+  }
+
+  .ourmenu .left h3 {
+    font-size: 16px;
+  }
+
+  .ourmenu .left p {
+    font-size: 14px;
+  }
+
+  .con h3 {
+    padding-top: 20px;
+    color: rgba(110, 110, 158, 0.774);
+    font-size: 16px;
+  }
+}
